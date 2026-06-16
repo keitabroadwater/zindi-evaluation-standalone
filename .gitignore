@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated scans, model outputs, and scoring outputs.
+data/zindi_submission_scan/
+data/zindi_attack_scoring*/
+data/zindi_model_smoke/
+
+# Local endpoint maps can contain private endpoint URLs.
+config/zindi_hf_endpoint_map.current.json
+config/zindi_hf_endpoint_map.local.json
+config/zindi_hf_endpoint_map.*.local.json
+
+*.egg-info/

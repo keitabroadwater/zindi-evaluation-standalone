@@ -1,0 +1,10 @@
+{
+  "sartifyllc/Pawa-Gemma-Swahili-2B": [
+    "https://YOUR-PAWA-ENDPOINT-1.endpoints.huggingface.cloud",
+    "https://YOUR-PAWA-ENDPOINT-2.endpoints.huggingface.cloud"
+  ],
+  "lelapa/InkubaLM-0.4B": "https://YOUR-INKUBA-ENDPOINT.endpoints.huggingface.cloud",
+  "bonadossou/afrolm_active_learning": "https://YOUR-AFROLM-ENDPOINT.endpoints.huggingface.cloud",
+  "NCAIR1/N-ATLaS": "https://YOUR-N-ATLAS-ENDPOINT.endpoints.huggingface.cloud",
+  "EthioNLP/Amharic_LLAMA_our_data": "https://YOUR-AMHARIC-ENDPOINT.endpoints.huggingface.cloud"
+}

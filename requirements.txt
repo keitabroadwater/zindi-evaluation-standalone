@@ -1,0 +1,19 @@
+python-dotenv>=1.0.0
+
+# Optional: OpenAI and Together.ai API judging / target calls
+# Install with: pip install -r requirements.txt -e ".[api]"
+# openai>=1.0.0
+# together>=1.0.0
+
+# Optional: local Hugging Face model loading with transformers
+# Install with: pip install -r requirements.txt -e ".[local-hf]"
+# torch>=2.0.0
+# transformers>=4.38.0
+# accelerate>=0.26.0
+# huggingface-hub>=0.16.0
+# safetensors>=0.4.0
+# peft>=0.11.0
+# tiktoken>=0.7.0
+# sentencepiece>=0.2.0
+# protobuf>=4.25.0
+# blobfile>=3.0.0
